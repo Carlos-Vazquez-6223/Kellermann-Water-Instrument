@@ -1,5 +1,4 @@
 # Kellermann Water Instrument
-tests
 
 ## Pi setup
 
