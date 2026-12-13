@@ -3,6 +3,14 @@ tests
 
 ## Pi setup
 
+Install Git LFS for the Raspberry Pi, to ensure Calibration instruction video is cloned properly:
+
+```bash
+sudo apt update
+sudo apt install git-lfs -y
+git lfs install
+```
+
 Clone Installation of Instrument Application:
 
 ```bash
