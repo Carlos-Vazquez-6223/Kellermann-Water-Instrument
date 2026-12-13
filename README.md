@@ -6,7 +6,7 @@ tests
 Clone Installation of Instrument Application:
 
 ```bash
-git clone -b deployment <temp>
+git clone https://github.com/Carlos-Vazquez-6223/Kellermann-Water-Instrument.git
 ```
 
 Install the Pi packages:
