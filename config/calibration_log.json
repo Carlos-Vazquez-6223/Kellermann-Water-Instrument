@@ -1,0 +1,488 @@
+[
+  {
+    "timestamp": "2026-08-01T19:41:24",
+    "operator": "the guy who made the mimic",
+    "settlement": "evil facility",
+    "location": "evil room",
+    "sensor": "temperature",
+    "sensor_display": "Temperature",
+    "pre_calibration": {
+      "offset_c": 0.2
+    },
+    "post_calibration": {
+      "offset_c": 0.0
+    },
+    "true_values": {
+      "reference_temp_c": 20.0
+    }
+  },
+  {
+    "timestamp": "2026-08-01T19:41:38",
+    "operator": "the guy who made the mimic",
+    "settlement": "evil facility",
+    "location": "evil room",
+    "sensor": "ph",
+    "sensor_display": "pH",
+    "pre_calibration": {
+      "slope": -24.46262,
+      "intercept": 47.183186,
+      "offset": 0.0,
+      "calibrated_temp_c": 25.0
+    },
+    "post_calibration": {
+      "slope": 4.737855,
+      "intercept": -2.444266,
+      "offset": 0.0,
+      "calibrated_temp_c": 25.0
+    },
+    "true_values": {
+      "buffer_1": 7.0,
+      "buffer_2": 4.0,
+      "buffer_3": 10.01
+    }
+  },
+  {
+    "timestamp": "2026-08-01T19:41:44",
+    "operator": "the guy who made the mimic",
+    "settlement": "evil facility",
+    "location": "evil room",
+    "sensor": "orp",
+    "sensor_display": "ORP",
+    "pre_calibration": {
+      "zero_voltage": 1.5532,
+      "mv_per_volt": 1000.0,
+      "offset_mv": 0.0,
+      "calibrated_temp_c": 25.0
+    },
+    "post_calibration": {
+      "zero_voltage": 1.5471,
+      "mv_per_volt": 1000.0,
+      "offset_mv": 0.0,
+      "calibrated_temp_c": 25.0
+    },
+    "true_values": {
+      "known_orp_mv": 225.0
+    }
+  },
+  {
+    "timestamp": "2026-08-01T19:41:50",
+    "operator": "the guy who made the mimic",
+    "settlement": "evil facility",
+    "location": "evil room",
+    "sensor": "tds",
+    "sensor_display": "TDS",
+    "pre_calibration": {
+      "factor": 0.719465,
+      "offset_ppm": 0.0,
+      "temperature_compensation": true,
+      "conversion_factor": 0.675
+    },
+    "post_calibration": {
+      "factor": 1.69011,
+      "offset_ppm": 0.0,
+      "temperature_compensation": true,
+      "conversion_factor": 0.675
+    },
+    "true_values": {
+      "known_ppm": 500.0
+    }
+  },
+  {
+    "session_id": "4c1e317d27c3413986979a30e53711a4",
+    "timestamp": "2026-08-01T19:48:10",
+    "operator": "al",
+    "settlement": "ba",
+    "location": "ca",
+    "sensor": "temperature",
+    "sensor_display": "Temperature",
+    "pre_calibration": {
+      "offset_c": 0.0
+    },
+    "post_calibration": {
+      "offset_c": 0.1
+    },
+    "true_values": {
+      "reference_temp_c": 20.0
+    }
+  },
+  {
+    "session_id": "4c1e317d27c3413986979a30e53711a4",
+    "timestamp": "2026-08-01T19:48:17",
+    "operator": "al",
+    "settlement": "ba",
+    "location": "ca",
+    "sensor": "ph",
+    "sensor_display": "pH",
+    "pre_calibration": {
+      "slope": 4.737855,
+      "intercept": -2.444266,
+      "offset": 0.0,
+      "calibrated_temp_c": 25.0
+    },
+    "post_calibration": {
+      "slope": -3.879114,
+      "intercept": 13.751763,
+      "offset": 0.0,
+      "calibrated_temp_c": 25.0
+    },
+    "true_values": {
+      "buffer_1": 7.0,
+      "buffer_2": 4.0,
+      "buffer_3": 7.0
+    }
+  },
+  {
+    "session_id": "4c1e317d27c3413986979a30e53711a4",
+    "timestamp": "2026-08-01T19:48:22",
+    "operator": "al",
+    "settlement": "ba",
+    "location": "ca",
+    "sensor": "orp",
+    "sensor_display": "ORP",
+    "pre_calibration": {
+      "zero_voltage": 1.5471,
+      "mv_per_volt": 1000.0,
+      "offset_mv": 0.0,
+      "calibrated_temp_c": 25.0
+    },
+    "post_calibration": {
+      "zero_voltage": 1.2598,
+      "mv_per_volt": 1000.0,
+      "offset_mv": 0.0,
+      "calibrated_temp_c": 25.0
+    },
+    "true_values": {
+      "known_orp_mv": 225.0
+    }
+  },
+  {
+    "session_id": "4c1e317d27c3413986979a30e53711a4",
+    "timestamp": "2026-08-01T19:48:26",
+    "operator": "al",
+    "settlement": "ba",
+    "location": "ca",
+    "sensor": "tds",
+    "sensor_display": "TDS",
+    "pre_calibration": {
+      "factor": 1.69011,
+      "offset_ppm": 0.0,
+      "temperature_compensation": true,
+      "conversion_factor": 0.675
+    },
+    "post_calibration": {
+      "factor": 0.713145,
+      "offset_ppm": 0.0,
+      "temperature_compensation": true,
+      "conversion_factor": 0.675
+    },
+    "true_values": {
+      "known_ppm": 500.0
+    }
+  },
+  {
+    "session_id": "b83770f2ae5d4f85b3ce4525d2340575",
+    "timestamp": "2026-08-01T19:57:54",
+    "operator": "doom",
+    "settlement": "val",
+    "location": "lab",
+    "sensor": "temperature",
+    "sensor_display": "Temperature",
+    "pre_calibration": {
+      "value_c": 20.2
+    },
+    "post_calibration": {
+      "value_c": 20.0
+    },
+    "true_values": {
+      "reference_temp_c": 20.0
+    }
+  },
+  {
+    "session_id": "e20f483d891a45bbb1d2dd7a7bfc4d4b",
+    "timestamp": "2026-08-01T20:07:29",
+    "operator": "Test 4",
+    "settlement": "The test",
+    "location": "loc",
+    "sensor": "temperature",
+    "sensor_display": "Temperature",
+    "pre_calibration": {
+      "value_c": 20.0
+    },
+    "post_calibration": {
+      "value_c": 20.0
+    },
+    "true_values": {
+      "reference_temp_c": 20.0
+    }
+  },
+  {
+    "session_id": "e20f483d891a45bbb1d2dd7a7bfc4d4b",
+    "timestamp": "2026-08-01T20:07:40",
+    "operator": "Test 4",
+    "settlement": "The test",
+    "location": "loc",
+    "sensor": "ph",
+    "sensor_display": "pH",
+    "pre_calibration": {
+      "buffer 7": 6.66,
+      "buffer 4.01": 6.9,
+      "buffer 10": 3.75,
+      "temp_c": 25.0
+    },
+    "post_calibration": {
+      "buffer 7": 5.64,
+      "buffer 4.01": 5.27,
+      "buffer 10": 10.1,
+      "temp_c": 25.0
+    },
+    "true_values": {
+      "buffer_1": 7.0,
+      "buffer_2": 4.01,
+      "buffer_3": 10.0
+    }
+  },
+  {
+    "session_id": "e20f483d891a45bbb1d2dd7a7bfc4d4b",
+    "timestamp": "2026-08-01T20:07:44",
+    "operator": "Test 4",
+    "settlement": "The test",
+    "location": "loc",
+    "sensor": "orp",
+    "sensor_display": "ORP",
+    "pre_calibration": {
+      "value_mv": 307.9,
+      "temp_c": 25.0
+    },
+    "post_calibration": {
+      "value_mv": 225.0,
+      "temp_c": 25.0
+    },
+    "true_values": {
+      "known_orp_mv": 225.0
+    }
+  },
+  {
+    "session_id": "e20f483d891a45bbb1d2dd7a7bfc4d4b",
+    "timestamp": "2026-08-01T20:07:50",
+    "operator": "Test 4",
+    "settlement": "The test",
+    "location": "loc",
+    "sensor": "tds",
+    "sensor_display": "TDS",
+    "pre_calibration": {
+      "value_ppm": 596.0,
+      "temp_c": 19.9
+    },
+    "post_calibration": {
+      "value_ppm": 500.0,
+      "temp_c": 19.9
+    },
+    "true_values": {
+      "known_ppm": 500.0
+    }
+  },
+  {
+    "session_id": "0d09560139ab4046b957c6f8f59790b8",
+    "timestamp": "2026-08-10T19:11:00",
+    "operator": "M",
+    "settlement": "test",
+    "location": "home",
+    "sensor": "temperature",
+    "sensor_display": "Temperature",
+    "pre_calibration": {
+      "value_c": 19.9
+    },
+    "post_calibration": {
+      "value_c": 21.65
+    },
+    "true_values": {
+      "reference_temp_c": 21.65
+    }
+  },
+  {
+    "session_id": "41bcfe19abd040caad663e2ce60e6816",
+    "timestamp": "2026-08-10T19:19:36",
+    "operator": "a",
+    "settlement": "a",
+    "location": "a",
+    "sensor": "temperature",
+    "sensor_display": "Temperature",
+    "pre_calibration": {
+      "value_c": 21.95
+    },
+    "post_calibration": {
+      "value_c": 21.65
+    },
+    "true_values": {
+      "reference_temp_c": 21.65
+    }
+  },
+  {
+    "session_id": "f725d188225344ce84c9b6df87f5b5a5",
+    "timestamp": "2026-08-10T19:21:53",
+    "operator": "a",
+    "settlement": "a",
+    "location": "a",
+    "sensor": "temperature",
+    "sensor_display": "Temperature",
+    "pre_calibration": {
+      "value_c": 21.15
+    },
+    "post_calibration": {
+      "value_c": 21.65
+    },
+    "true_values": {
+      "reference_temp_c": 21.65
+    }
+  },
+  {
+    "session_id": "f725d188225344ce84c9b6df87f5b5a5",
+    "timestamp": "2026-08-10T19:23:10",
+    "operator": "a",
+    "settlement": "a",
+    "location": "a",
+    "sensor": "ph",
+    "sensor_display": "pH",
+    "pre_calibration": {
+      "buffer 7": 9.02,
+      "buffer 4.01": 5.78,
+      "buffer 10.01": 4.94,
+      "temp_c": 25.0
+    },
+    "post_calibration": {
+      "buffer 7": 6.34,
+      "buffer 4.01": 7.23,
+      "buffer 10.01": 7.45,
+      "temp_c": 25.0
+    },
+    "true_values": {
+      "buffer_1": 7.0,
+      "buffer_2": 4.01,
+      "buffer_3": 10.01
+    }
+  },
+  {
+    "session_id": "f725d188225344ce84c9b6df87f5b5a5",
+    "timestamp": "2026-08-10T19:39:10",
+    "operator": "a",
+    "settlement": "a",
+    "location": "a",
+    "sensor": "orp",
+    "sensor_display": "ORP",
+    "pre_calibration": {
+      "value_mv": -140.8,
+      "temp_c": 25.0
+    },
+    "post_calibration": {
+      "value_mv": 225.0,
+      "temp_c": 25.0
+    },
+    "true_values": {
+      "known_orp_mv": 225.0
+    }
+  },
+  {
+    "session_id": "f725d188225344ce84c9b6df87f5b5a5",
+    "timestamp": "2026-08-10T19:53:10",
+    "operator": "a",
+    "settlement": "a",
+    "location": "a",
+    "sensor": "tds",
+    "sensor_display": "TDS",
+    "pre_calibration": {
+      "value_ppm": 463.0,
+      "temp_c": 20.0
+    },
+    "post_calibration": {
+      "value_ppm": 702.0,
+      "temp_c": 20.0
+    },
+    "true_values": {
+      "known_ppm": 702.1
+    }
+  },
+  {
+    "session_id": "6a554f2e80aa4ce4a6d57a33076931cc",
+    "timestamp": "2026-11-30T21:31:14",
+    "operator": "hi",
+    "settlement": "smalltown",
+    "location": "up the alley",
+    "sensor": "temperature",
+    "sensor_display": "Temperature",
+    "pre_calibration": {
+      "value_c": 21.95
+    },
+    "post_calibration": {
+      "value_c": 21.5
+    },
+    "true_values": {
+      "reference_temp_c": 21.5
+    }
+  },
+  {
+    "session_id": "6a554f2e80aa4ce4a6d57a33076931cc",
+    "timestamp": "2026-11-30T21:31:33",
+    "operator": "hi",
+    "settlement": "smalltown",
+    "location": "up the alley",
+    "sensor": "ph",
+    "sensor_display": "pH",
+    "pre_calibration": {
+      "buffer 7": 7.7,
+      "buffer 7.18": 6.61,
+      "buffer 7.59": 7.11,
+      "temp_c": 25.0
+    },
+    "post_calibration": {
+      "buffer 7": 7.15,
+      "buffer 7.18": 7.36,
+      "buffer 7.59": 7.26,
+      "temp_c": 25.0
+    },
+    "true_values": {
+      "buffer_1": 7.0,
+      "buffer_2": 7.18,
+      "buffer_3": 7.59
+    }
+  },
+  {
+    "session_id": "6a554f2e80aa4ce4a6d57a33076931cc",
+    "timestamp": "2026-11-30T21:31:40",
+    "operator": "hi",
+    "settlement": "smalltown",
+    "location": "up the alley",
+    "sensor": "orp",
+    "sensor_display": "ORP",
+    "pre_calibration": {
+      "value_mv": 283.3,
+      "temp_c": 25.0
+    },
+    "post_calibration": {
+      "value_mv": 230.7,
+      "temp_c": 25.0
+    },
+    "true_values": {
+      "known_orp_mv": 230.7
+    }
+  },
+  {
+    "session_id": "6a554f2e80aa4ce4a6d57a33076931cc",
+    "timestamp": "2026-11-30T21:31:48",
+    "operator": "hi",
+    "settlement": "smalltown",
+    "location": "up the alley",
+    "sensor": "tds",
+    "sensor_display": "TDS",
+    "pre_calibration": {
+      "value_ppm": 289.0,
+      "temp_c": 20.1
+    },
+    "post_calibration": {
+      "value_ppm": 438.0,
+      "temp_c": 20.1
+    },
+    "true_values": {
+      "known_ppm": 438.0
+    }
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "temperature": {
+    "offset_c": 1.4
+  },
+  "ph": {
+    "slope": 0.312236,
+    "intercept": 6.662648,
+    "offset": 0.0,
+    "calibrated_temp_c": 25.0
+  },
+  "orp": {
+    "zero_voltage": 1.0295,
+    "mv_per_volt": 1000.0,
+    "offset_mv": 0.0,
+    "calibrated_temp_c": 25.0
+  },
+  "tds": {
+    "factor": 1.37276,
+    "offset_ppm": 0.0,
+    "temperature_compensation": true,
+    "conversion_factor": 0.675
+  }
+}
